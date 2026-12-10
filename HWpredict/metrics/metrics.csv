@@ -1,0 +1,9 @@
+model,metric,value
+model_to_hardware,mae,22.712254581151836
+model_to_hardware,rmse,53.81041533464114
+model_to_hardware,r2,-0.18204712850133364
+hardware_to_model,mae,2.7505555555555556
+hardware_to_model,rmse,3.5438765654451214
+hardware_to_model,r2,-0.02239592964824122
+hardware_to_model,exact_rank_accuracy,0.2222222222222222
+hardware_to_model,within_one_rank_accuracy,0.2222222222222222
